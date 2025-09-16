@@ -1,0 +1,25 @@
+### Gradle ###
+.gradle/
+build/
+
+### IDE files ###
+*.iml
+.idea/
+*.ipr
+*.iws
+out/
+
+### OS files ###
+.DS_Store
+Thumbs.db
+
+### Database ###
+*.mv.db
+*.h2.db
+
+### Logs ###
+*.log
+
+### Others ###
+HELP.md
+db_dev.mv.db
